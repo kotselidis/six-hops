@@ -1,0 +1,10 @@
+{
+  "catalogs": {},
+  "aliases": {
+    "hops": {
+      "script-ref": "SixHops.java",
+      "description": "Fly along the way that a vector search takes through 224,482 Wikipedia articles. Quarkus, JVector, TornadoVM, jitNN"
+    }
+  },
+  "templates": {}
+}

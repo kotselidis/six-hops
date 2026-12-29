@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six Hops</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="space" tabindex="0" aria-label="All articles of the Simple English Wikipedia as stars. Drag to turn, scroll to come closer, click a star to read it."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header>
+  <h1>Six Hops</h1>
+  <p id="said" role="status">Waking up</p>
+</header>
+<ol id="way" aria-label="The way of the search"></ol>
+<div id="side">
+<section id="machine" aria-label="What does the work">
+  <div id="who" role="group" aria-label="Who does the work"><button id="cpu" type="button" aria-pressed="false">CPU</button><button id="gpu" type="button" aria-pressed="true">GPU</button></div>
+  <dl id="busy">
+    <dt>CPU</dt><dd><i><b id="cpuBar"></b></i><span id="cpuLoad">…</span></dd>
+    <dt>GPU</dt><dd><i><b id="gpuBar"></b></i><span id="gpuLoad">…</span></dd>
+  </dl>
+  <p id="took"></p>
+  <ul id="software"></ul>
+</section>
+<aside id="card" hidden>
+  <p id="step"></p>
+  <h2 id="title"></h2>
+  <p id="text"></p>
+  <button id="begin" type="button">Start from here</button> <button id="back" type="button">Back to the list</button>
+</aside>
+<section id="found" hidden aria-label="What the search found">
+  <h2>Found</h2>
+  <ol id="hits"></ol>
+  <p id="check"></p>
+</section>
+</div>
+<form id="ask">
+  <p id="from" hidden>From <b></b> <button type="button">Start at the usual place</button></p>
+  <div class="line">
+    <input id="question" type="text" maxlength="300" autocomplete="off" aria-label="What are you looking for?" placeholder="What are you looking for?" disabled>
+    <button id="go" disabled>Fly there</button>
+  </div>
+  <div class="line quiet"><span id="ideas"></span><button id="again" type="button" disabled>Build it again</button></div>
+</form>
+<script type="module" src="app.js"></script>
+</body>
+</html>
