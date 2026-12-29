@@ -30,4 +30,4 @@
 //FILES META-INF/resources/style.css=src/main/resources/META-INF/resources/style.css
 //FILES application.properties=src/main/resources/application.properties
 //COMPILE_OPTIONS -parameters
-//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED --add-modules jdk.incubator.vector -Xmx6g
+//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-modules jdk.incubator.vector -Xmx6g
