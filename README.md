@@ -12,14 +12,16 @@ In 30 test questions, the search needed 4 to 17 hops (7 in the middle), looked a
 
 You need Java 25 and a GPU that TornadoVM supports.
 
+With [JBang](https://www.jbang.dev), one line is enough, without cloning anything:
+
 ```bash
-./run.sh
+jbang hops@kotselidis/six-hops
 ```
 
-Or, with [JBang](https://www.jbang.dev), without building anything yourself:
+Or clone this repository, and build, test and start it:
 
 ```bash
-jbang SixHops.java
+./run.sh
 ```
 
 Then open http://localhost:8160. The first start downloads 746 MB from Hugging Face into `~/.cache/six-hops` and checks it. Later starts need no network. The demo ends when you close the page.
